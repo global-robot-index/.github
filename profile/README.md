@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://globalrobotindex.com/en"><img src="https://globalrobotindex.com/press/gri-logo-en-dark.png" alt="Global Robot Index" width="360"></a>
+  <a href="https://globalrobotindex.com/en"><img src="banner.png" alt="Global Robot Index: robot specifications, every number sourced" width="100%"></a>
 </p>
 
 **[Global Robot Index](https://globalrobotindex.com/en)** (GRI, 全球机器人指数) is an independent, source-backed reference for robots and the companies that make them: humanoids, quadrupeds, robot arms, cobots, mobile robots, robot hands, actuators and sensors. It is published in English and Chinese.
